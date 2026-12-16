@@ -34,7 +34,13 @@ def xem_hang_doi():
 
 
 def in_tiep():
-    pass
+    global giay_con
+    if not hang_doi:
+        return -1
+
+    lenh_dau = hang_doi.pop(0)
+    giay_con -= lenh_dau["so_trang"]
+    return lenh_dau["so_trang"] * GIA_TRANG
 
 
 if __name__ == "__main__":
